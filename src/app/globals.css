@@ -1,0 +1,37 @@
+@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
+
+:root {
+  /* VidIQ Inspired Palette - Custom Variables for Tailwind config reference if needed */
+  --background: #0F1119;
+  --foreground: #F8FAFC;
+
+  --card: #0E0F11;
+  --card-foreground: #F8FAFC;
+
+  --primary: #3B82F6;
+  --primary-foreground: #FFFFFF;
+
+  --secondary: #1E293B;
+  --secondary-foreground: #F8FAFC;
+
+  --muted: #1E293B;
+  --muted-foreground: #94A3B8;
+
+  --border: #1E293B;
+  --input: #1E293B;
+
+  --radius: 0.5rem;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Custom Glass Utility */
+.glass-panel {
+  @apply bg-[#0F1119]/80 backdrop-blur-md border border-white/5 rounded-lg;
+}
